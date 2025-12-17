@@ -1,7 +1,4 @@
-dadaddd
-
-
-
-
-
+escribo en segundo archivo
+2º linea en archivo2
+3º linea en archivo2
 
